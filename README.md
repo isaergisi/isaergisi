@@ -17,10 +17,11 @@ network-level protection, explainable decisions, and clean engineering.
 
 ## About me
 
-- I work on cybersecurity, DNS filtering, network protection, and backend systems.
-- I am developing **FamSecur**, a privacy-first family internet security system that operates at DNS/router level.
-- I prefer security controls that protect people without collecting their private conversations, screens, or browsing history.
-- I enjoy turning security ideas into testable, documented, working prototypes.
+- I am a **Computer Engineering student at Pamukkale University**, focused on cybersecurity.
+- My interests include **web application security, OWASP Top 10, network security, vulnerability analysis, secure software development, and backend systems**.
+- I am passionate about developing practical solutions that reduce security risks and address complex cybersecurity challenges.
+- I have a solid programming foundation in **C, Python, and Java**, which I use to turn security concepts into testable, documented, working projects.
+- I am currently developing **FamSecur**, a privacy-first family internet security system that provides DNS/router-level protection without monitoring private conversations, screens, or browsing history.
 - Based in **Ankara / Denizli, Türkiye**.
 
 ---
