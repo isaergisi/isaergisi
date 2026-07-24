@@ -2,10 +2,10 @@
 
 # İsa Ergişi
 
-### Cybersecurity Researcher · Network Security & Python Developer
+### Computer Engineering Student · Cybersecurity & Software Development
 
-Building practical, privacy-conscious security tools with a focus on
-network-level protection, explainable decisions, and clean engineering.
+Exploring application security, network defense, and secure software development
+through practical, documented, and testable projects.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isa-ergi%C5%9Fi-830a4a32b/)
 [![Medium](https://img.shields.io/badge/Medium-Read%20my%20articles-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@isaergisi0)
@@ -28,9 +28,12 @@ network-level protection, explainable decisions, and clean engineering.
 
 ## Technical focus
 
-### Security & networking
+### Cybersecurity
 
 ![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Research-1B5E20?style=flat-square&logo=hackthebox&logoColor=white)
+![OWASP Top 10](https://img.shields.io/badge/OWASP-Top%2010-000000?style=flat-square&logo=owasp&logoColor=white)
+![Application Security](https://img.shields.io/badge/Application-Security-8B0000?style=flat-square&logo=securityscorecard&logoColor=white)
+![Vulnerability Analysis](https://img.shields.io/badge/Vulnerability-Analysis-B71C1C?style=flat-square&logo=bugcrowd&logoColor=white)
 ![DNS](https://img.shields.io/badge/DNS-Filtering-33691E?style=flat-square&logo=cloudflare&logoColor=white)
 ![Network Security](https://img.shields.io/badge/Network-Security-2E7D32?style=flat-square&logo=fortinet&logoColor=white)
 ![Threat Intelligence](https://img.shields.io/badge/Threat-Intelligence-558B2F?style=flat-square&logo=virustotal&logoColor=white)
@@ -38,6 +41,7 @@ network-level protection, explainable decisions, and clean engineering.
 
 ### Languages & development
 
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
