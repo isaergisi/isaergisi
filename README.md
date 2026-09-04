@@ -65,7 +65,6 @@ through practical, documented, and testable projects.
 | --- | --- | --- |
 | [FamSecur](https://github.com/isaergisi/FamSecur) | Privacy-first, DNS/router-level family internet security prototype with curated threat intelligence and explainable filtering. | Python, DNS, SQLite, JavaScript |
 | [selym](https://github.com/isaergisi/selym) | A 2D platformer prototype featuring movement, collectibles, and survival mechanics. | Python, Pygame |
-| [JavaLib](https://github.com/isaergisi/JavaLib) | An object-oriented library management project developed as a structured Java application. | Java, OOP |
 
 ---
 
