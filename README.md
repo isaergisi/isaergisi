@@ -64,6 +64,7 @@ through practical, documented, and testable projects.
 | Project | Description | Stack |
 | --- | --- | --- |
 | [FamSecur](https://github.com/isaergisi/FamSecur) | Privacy-first, DNS/router-level family internet security prototype with curated threat intelligence and explainable filtering. | Python, DNS, SQLite, JavaScript |
+| [FamSecur Website](https://github.com/isaergisi/famsecur-website) | Official website for FamSecur with a product showcase, parent dashboard and admin panel, backed by a JWT-secured REST API. | Python, Django REST Framework, React, SQLite |
 | [selym](https://github.com/isaergisi/selym) | A 2D platformer prototype featuring movement, collectibles, and survival mechanics. | Python, Pygame |
 
 ---
