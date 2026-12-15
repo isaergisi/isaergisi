@@ -64,17 +64,18 @@ through practical, documented, and testable projects.
 | Project | Description | Stack |
 | --- | --- | --- |
 | [FamSecur](https://github.com/isaergisi/FamSecur) | Family internet security platform: product site, parent dashboard and admin panel backed by a JWT-secured REST API, with an AI-based risk model. | Python, Django REST Framework, React, SQLite |
+
 ---
 
 ## Current work
 
 ```text
 FamSecur
-├── DNS and router-level filtering
-├── Privacy-preserving event logging
-├── Gambling and adult-content domain intelligence
-├── USOM phishing and malware integration
-└── OpenWrt-oriented gateway architecture
+├── Django REST API secured with JWT
+├── Parent dashboard and admin panel (React)
+├── AI-based domain risk model with explainable decisions
+├── Gambling, adult-content, phishing and malware categories
+└── Privacy-first design: no messages, screens or browsing history collected
 ```
 
 ---
